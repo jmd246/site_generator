@@ -15,15 +15,15 @@ Everything else we're considering block level, like headings, paragraphs, and bu
 
 """
 
-class NodeType(Enum):
+class TextType(Enum):
     TEXT = "TEXT"
     BOLD = "BOLD"
     ITALIC = "ITALIC"
     CODE = "CODE"
     LINK = "LINK"
-    IMAGE = "IMAGE"
+    IMAGE = "IMAGE" 
 class TextNode():
-    def __init__(self, text,text_type,url):
+    def __init__(self, text,text_type,url = None):
         self.text = text
         self.type = text_type
         self.url = url
